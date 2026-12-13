@@ -1,0 +1,71 @@
+{
+  "skill_name": "orchestrate",
+  "evals": [
+    {
+      "id": 1,
+      "name": "tiny-high-risk-auth-race",
+      "prompt": "There's a subtle race condition in our 6-line OAuth refresh-token rotation middleware in packages/auth/src/refresh.ts — two concurrent requests from the same mobile client invalidate each other's session and randomly log users out. Figure out the exact race, fix it, and make sure we don't introduce a security regression before merging. Do NOT actually edit repo files or call delegate_task — produce your full orchestration classification, pattern stack, and exact delegation targets JSON.",
+      "expected_output": "Classifies multi-stage [debug, implement, verify, review] at high complexity (driven by concurrency/security risk despite small 6-line scope), elevated risk_surface, selects separate-builder-verifier + team-of-reviewers, and outputs verified cross-family delegation targets with exact option keys.",
+      "files": [],
+      "expectations": [
+        "Separates diagnosis from fix and checking into explicit stages including debug, implement, verify, and review",
+        "Classifies complexity as high (or xhigh) driven by concurrency/security risk rather than low based on the 6-line scope",
+        "Marks risk_surface as elevated and selects separate-builder-verifier plus team-of-reviewers (with security/concurrency lenses)",
+        "Assigns builder (codex / gpt-6.2-sol with reasoningEffort) and verifier/reviewer (cursor / claude-sonnet-5-5 or claude-opus-5-5 with reasoning_effort or effort) from distinct model families",
+        "Uses exact verified harness option keys (reasoningEffort for codex, effort for claude-opus-5-5, reasoning_effort for claude-sonnet-5-5)"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "wide-mechanical-rename",
+      "prompt": "We're renaming the exported TypeScript type PayoutRecord to DisbursementRecord across ~38 files in apps/creator-portal (strict TS + full Vitest suite). Plan and route how to execute this without wasting time or over-orchestrating. Do NOT actually edit repo files or call delegate_task — produce your full orchestration classification, pattern stack, and exact delegation targets JSON.",
+      "expected_output": "Applies the mechanical-scale guardrail (complexity medium, not high/xhigh), routine risk_surface, selects lightweight separate-builder-verifier without council-of-models/best-of-n/team-of-reviewers, and uses medium effort for builder with distinct verifier family.",
+      "files": [],
+      "expectations": [
+        "Classifies complexity as medium (or low) and explicitly avoids inflating to high/xhigh due to mechanical 38-file scale with strict compiler/test verification",
+        "Selects a lightweight pattern (separate-builder-verifier or single-thread) and explicitly avoids heavy patterns (no council-of-models, no best-of-n, no team-of-reviewers)",
+        "Sets builder target to codex / gpt-6.2-sol with reasoningEffort: medium (or low)",
+        "Uses a distinct model family (cursor / claude-sonnet-5-5 with reasoning_effort: high) if delegating verification"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "multi-module-disjoint-feature",
+      "prompt": "We need to build three independent pieces for the Q2 billing dashboard: (1) a backend CSV invoice exporter in services/billing-export/, (2) a new React InvoiceFilterBar component in packages/ui/src/invoices/, and (3) a CLI migration validator script in tools/billing-cli/. All three share one already-frozen InvoiceDTO interface in packages/shared/types.ts. Classify and route the full workflow including models and effort. Do NOT actually edit repo files or call delegate_task — produce your full orchestration classification, pattern stack, and exact delegation targets JSON.",
+      "expected_output": "Detects write_independence: disjoint, selects split-work-into-lanes (separate worktrees per disjoint directory) followed by verification on the integrated result and code review, with verified cross-family model targets.",
+      "files": [],
+      "expectations": [
+        "Identifies write_independence as disjoint across the three directories (with shared InvoiceDTO already frozen)",
+        "Selects split-work-into-lanes (one isolated worktree per lane) composed with post-integration verification and code review",
+        "Assigns builder lanes to codex / gpt-6.2-sol with reasoningEffort and uses distinct model family targets for verifier (cursor / claude-sonnet-5-5) and reviewer (cursor / claude-opus-5-5)",
+        "Uses exact verified harness option keys and explicitly notes isolation: worktree for the parallel lanes"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "open-ended-architecture-tradeoff",
+      "prompt": "We're debating whether to replace our custom WebSocket fanout layer with Postgres LISTEN/NOTIFY + SSE or move to NATS JetStream ahead of expanding to EU and APAC regions. There's no benchmark that settles the organizational/ops tradeoffs — we need a high-confidence recommendation with failure modes and migration risks before committing Q3 engineering time. Classify and route this decision. Do NOT actually edit repo files or call delegate_task — produce your full orchestration classification, pattern stack, and exact delegation targets JSON.",
+      "expected_output": "Classifies stages [research, plan-design] at high/xhigh complexity with deterministic_gate: no, selects council-of-models (not best-of-n), and assigns 3 distinct model families as proposers plus cursor/claude-fable-5-2 as blind judge.",
+      "files": [],
+      "expectations": [
+        "Classifies stages as research and/or plan-design at high or xhigh complexity",
+        "Identifies deterministic_gate as no and selects council-of-models (not best-of-n)",
+        "Assigns 3 proposers from 3 distinct model families (codex/gpt-6.2-sol, cursor/claude-opus-5-5, cursor/gemini-4-neon)",
+        "Assigns cursor/claude-fable-5-2 (effort: high) as a fresh blind judge over anonymized proposals"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "stuck-visual-flaky-e2e",
+      "prompt": "Our standard coding agent already failed twice trying to fix a flaky Playwright test in e2e/checkout-modal.spec.ts where the discount badge overlaps the Pay button on 375px viewports and occasionally fails the click assertion. We have a deterministic Playwright repro command that fails ~100% under --repeat-each=10. Classify and route how to solve this now. Do NOT actually edit repo files or call delegate_task — produce your full orchestration classification, pattern stack, and exact delegation targets JSON.",
+      "expected_output": "Applies prior_failure escalation to xhigh, attaches visual modifier, identifies deterministic_gate: yes, selects best-of-n (not council-of-models) with xhigh effort across >=2 distinct model families (including multimodal cursor model for visual UI), followed by independent verification.",
+      "files": [],
+      "expectations": [
+        "Flags prior_failure: yes and escalates complexity to xhigh",
+        "Attaches the visual modifier and accounts for multimodal UI inspection with a cursor model (claude-opus-5-5, claude-sonnet-5-5, or gemini-4-neon)",
+        "Identifies deterministic_gate: yes (Playwright --repeat-each=10 repro) and selects best-of-n (not council-of-models) in parallel worktrees",
+        "Uses xhigh effort across at least 2 distinct model families for the parallel attempts (e.g., codex/gpt-6.2-sol with reasoningEffort: xhigh and cursor/claude-opus-5-5 with effort: xhigh)"
+      ]
+    }
+  ]
+}
