@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1797119177795,
+      "path": "_views/Inbox.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1797054660069,
+      "path": "_views/Today.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1797054666709,
+      "path": "_views/Upcoming.md"
+    },
+    {
+      "type": "group",
+      "ctime": 1797119192587,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1797132477668,
+          "path": "_collections/Goals.base",
+          "title": "Goals"
+        },
+        {
+          "type": "file",
+          "ctime": 1797054480978,
+          "path": "_collections/Projects.base",
+          "title": "Projects"
+        },
+        {
+          "type": "file",
+          "ctime": 1797054493007,
+          "path": "_collections/Tasks.base",
+          "title": "Tasks"
+        },
+        {
+          "type": "file",
+          "ctime": 1797054679222,
+          "path": "_collections/People.base",
+          "title": "People"
+        }
+      ],
+      "title": "Collections"
+    },
+    {
+      "type": "file",
+      "ctime": 1797133429874,
+      "path": "_schema/glossary.md"
+    }
+  ]
+}

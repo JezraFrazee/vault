@@ -5,6 +5,7 @@ The conventions every space follows, so templates, queries and agents work the s
 - [space-layout.md](space-layout.md): folder structure inside a space, and what `SPACE.md` holds
 - [frontmatter.md](frontmatter.md): note types and their properties
 - [naming.md](naming.md): files, folders, dates, links
+- [glossary.md](glossary.md): what goals, projects, tasks, areas and spaces mean here
 
 ## Changing the schema
 

@@ -1,0 +1,27 @@
+filters:
+  and:
+    - type == "project"
+formulas:
+  progress: ""
+  health: ""
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - status
+      - start-date
+      - due-date
+      - tasks
+      - tags
+      - priority
+      - formula.progress
+      - formula.health
+      - sub-projects
+    sort:
+      - property: sub-projects
+        direction: DESC
+      - property: status
+        direction: DESC
+  - type: kanban
+    name: View 2

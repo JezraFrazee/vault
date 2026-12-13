@@ -1,0 +1,73 @@
+{
+  "biggerIcons": "mobile",
+  "clickableIcons": "desktop",
+  "showAllFileIcons": false,
+  "showAllFolderIcons": false,
+  "minimalFolderIcons": true,
+  "showMarkdownTabIcons": true,
+  "showTitleIcons": true,
+  "showTagPillIcons": false,
+  "showMenuActions": true,
+  "showSuggestionIcons": false,
+  "showQuickSwitcherIcons": true,
+  "showMoveFileIcons": true,
+  "showItemName": "desktop",
+  "useSearchKeywords": "on",
+  "maxSearchResults": 100,
+  "colorPicker1": "list",
+  "colorPicker2": "rgb",
+  "uncolorHover": false,
+  "uncolorDrag": false,
+  "uncolorSelect": false,
+  "uncolorQuick": false,
+  "maxBackups": 2,
+  "dialogState": {
+    "iconMode": true,
+    "emojiMode": false,
+    "rulePage": "file"
+  },
+  "appIcons": {},
+  "tabIcons": {},
+  "fileIcons": {
+    "_schema/glossary.md": {
+      "icon": "lucide-book-marked"
+    },
+    "README.md": {
+      "icon": "lucide-book-type"
+    },
+    "_collections/Goals.base": {
+      "icon": "lucide-goal"
+    },
+    "_collections/People.base": {
+      "icon": "lucide-user"
+    },
+    "_collections/Projects.base": {
+      "icon": "lucide-gantt-chart",
+      "color": "gray"
+    },
+    "_collections/Tasks.base": {
+      "icon": "lucide-list-checks"
+    },
+    "_views/Inbox.md": {
+      "icon": "lucide-inbox"
+    },
+    "_views/Today.md": {
+      "icon": "lucide-calendar-days",
+      "color": "green"
+    },
+    "_views/Upcoming.md": {
+      "icon": "lucide-calendar-clock",
+      "color": "cyan"
+    }
+  },
+  "bookmarkIcons": {
+    "1797119192587": {
+      "icon": "lucide-database"
+    }
+  },
+  "tagIcons": {},
+  "propertyIcons": {},
+  "ribbonIcons": {},
+  "fileRules": [],
+  "folderRules": []
+}

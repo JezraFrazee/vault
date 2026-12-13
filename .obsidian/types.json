@@ -1,0 +1,20 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "created": "date",
+    "updated": "date",
+    "start-date": "datetime",
+    "due-date": "datetime",
+    "completed-date": "date",
+    "last-contact": "date",
+    "done": "checkbox",
+    "goal": "text",
+    "project": "text",
+    "sub-projects": "multitext",
+    "tasks": "multitext",
+    "sub-tasks": "multitext",
+    "blocked-by": "multitext"
+  }
+}

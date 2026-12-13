@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.path.startsWith("spaces/")
+    - '!file.name.startsWith(".")'
+    - or:
+        - file.tags.isEmpty()
+        - file.hasTag("needs-review")
+        - file.path.contains("/inbox/")
+    - '!file.hasTag("project")'
+views:
+  - type: table
+    name: Table

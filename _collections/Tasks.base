@@ -1,0 +1,13 @@
+filters:
+  and:
+    - type == "task"
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - done
+      - sub-tasks
+      - tags
+      - due-date
+      - blocked-by

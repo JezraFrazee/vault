@@ -4,7 +4,10 @@
   "alwaysUpdateLinks": true,
   "newFileLocation": "current",
   "attachmentFolderPath": "./attachments",
-  "showUnsupportedFiles": false,
+  "showUnsupportedFiles": true,
+  "settingsPopoutWindow": false,
+  "promptDelete": false,
+  "openBehavior": "daily",
   "userIgnoreFilters": [
     "scripts/"
   ]

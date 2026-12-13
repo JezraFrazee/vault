@@ -8,7 +8,12 @@ spaces/*
 .obsidian/workspaces.json
 .obsidian/cache
 .obsidian/graph.json
-.obsidian/plugins/*/data.json
+.obsidian/daily-notes.json
+.obsidian/plugins/*
+!.obsidian/plugins/*/
+.obsidian/plugins/*/*
+!.obsidian/plugins/*/data.json
+.obsidian/plugins/*/data.json.backup*
 .trash/
 
 # Alternate per-device config folders (e.g. .obsidian-mobile, .obsidian-<space>)

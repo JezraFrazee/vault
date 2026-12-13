@@ -21,7 +21,7 @@ if [[ -e "$dir" ]]; then
   exit 1
 fi
 
-folders=(inbox projects tasks areas people notes/daily resources archive
+folders=(inbox projects tasks goals areas people notes/daily resources archive
          _overrides/templates _overrides/skills)
 for f in "${folders[@]}"; do
   mkdir -p "$dir/$f"

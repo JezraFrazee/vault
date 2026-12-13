@@ -1,0 +1,18 @@
+icon: LiUsers
+filters:
+  or:
+    - file.hasTag("person")
+    - note.type == "person"
+views:
+  - type: table
+    name: People
+    order:
+      - file.name
+      - aliases
+      - tags
+      - file.mtime
+    sort:
+      - property: tags
+        direction: DESC
+      - property: file.name
+        direction: ASC

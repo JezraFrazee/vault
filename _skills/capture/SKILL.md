@@ -8,7 +8,7 @@ description: File a quick capture (idea, task, meeting note, contact detail) int
 1. **Find the space.** Use the space the user named or is working in. If that's unclear, ask. Never pick a space by guessing from content.
 2. **Classify the item** using `_schema/space-layout.md`:
    - something to do → task (under its project if there is one, otherwise `tasks/`)
-   - something about a person → `people/firstname-lastname.md` (create it from the template if missing, otherwise append under Interactions and update `last_contact`)
+   - something about a person → `people/firstname-lastname.md` (create it from the template if missing, otherwise append under Interactions and update `last-contact`)
    - something that happened today → today's daily note, `notes/daily/YYYY-MM-DD.md`, under Log
    - unclear → `inbox/<slug>.md`
 3. **Create from the template** in `_templates/` (or `spaces/<space>/_overrides/templates/` if one exists there). Fill in `created` and any frontmatter you know, and leave the rest empty rather than inventing values.

@@ -1,11 +1,12 @@
 ---
 type: task
 created: {{date:YYYY-MM-DD}}
-status: todo
+done: false
 project:
-owner: me
-due:
 priority: normal
+due-date:
+blocked-by: []
+sub-tasks: []
 tags: []
 ---
 

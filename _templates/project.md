@@ -2,8 +2,13 @@
 type: project
 created: {{date:YYYY-MM-DD}}
 status: active
+priority: normal
+goal:
 area:
-due:
+start-date: {{date:YYYY-MM-DD}}
+due-date:
+tasks: []
+sub-projects: []
 tags: []
 ---
 

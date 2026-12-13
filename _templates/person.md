@@ -5,8 +5,8 @@ name: {{title}}
 org:
 role:
 email:
-last_contact:
-tags: []
+last-contact:
+tags: [person]
 ---
 
 # {{title}}
