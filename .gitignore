@@ -1,0 +1,24 @@
+# Spaces are separate repos, cloned locally. Never commit them here.
+spaces/*
+!spaces/README.md
+
+# Obsidian: per-device layout and caches
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/graph.json
+.obsidian/plugins/*/data.json
+.trash/
+
+# Alternate per-device config folders (e.g. .obsidian-mobile, .obsidian-<space>)
+.obsidian-*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Secrets, just in case
+.env
+.env.*
